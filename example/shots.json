@@ -1,0 +1,9 @@
+{
+  "background": "#F4B942",
+  "ink": "#16302F",
+  "sizes": ["iphone", "play"],
+  "shots": [
+    { "page": "page.html", "text": "Never forget the charger", "run": "add('Passport',1);add('Charger');add('Swimsuit');add('Book')" },
+    { "page": "page.html", "text": "Start with an empty list" }
+  ]
+}
