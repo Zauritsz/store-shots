@@ -18,3 +18,7 @@ node shots.mjs example/shots.json
 `run` is executed as code, so only use a `shots.json` you trust. Stores change their sizes now and then: check before you upload.
 
 Test: `node test.mjs`
+
+## License
+
+[MIT](LICENSE): free to use, change and share.
